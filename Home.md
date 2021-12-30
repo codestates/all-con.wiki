@@ -2,7 +2,8 @@
 <br>
 <br>
 
-가고 싶은 콘서트가 있으신가요? **ALL-CON**에서 예매부터 모든 준비 끝!
+가고 싶은 콘서트가 있으신가요?<br>
+**ALL-CON**에서 예매부터 모든 준비 끝!
 
 ![로고](https://user-images.githubusercontent.com/85756211/147750159-90b22ea9-1ce9-44f3-bc98-b93db874676f.png)
 
