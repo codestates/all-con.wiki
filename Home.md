@@ -1,1 +1,1 @@
-Welcome to the ALL-CON wiki!
+![로고](https://user-images.githubusercontent.com/85756211/147750159-90b22ea9-1ce9-44f3-bc98-b93db874676f.png)
