@@ -110,15 +110,6 @@
 </details>
 
 <details>
-<summary>마이 페이지</summary>
-<div markdown="1">
-       
-![스크린샷, 2021-12-30 22-54-29](https://user-images.githubusercontent.com/83164003/147758282-c0349935-7bfb-4bf3-b792-2946e79074fc.png)
-
-</div>
-</details>
-
-<details>
 <summary>마이 페이지(프로필 수정)</summary>
 <div markdown="1">
        
