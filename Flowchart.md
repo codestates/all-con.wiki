@@ -1,4 +1,4 @@
-# 👣 <a href="https://miro.com/app/board/uXjVOe5oNHQ=/" target="_blank">FlowChart</a> 바로가기
+# 👣 <a href="https://miro.com/app/board/uXjVOY_-zeQ=/" target="_blank">FlowChart</a> 바로가기
 <br>
 <br>
 
