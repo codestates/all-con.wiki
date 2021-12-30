@@ -1,4 +1,4 @@
-# 🏠 <a href="https://daily6699.co.kr/" target="_blank">Homepage</a> 바로가기
+# 🏠 <a href="https://all-con.kr" target="_blank">Homepage</a> 바로가기
 <br>
 <br>
 
