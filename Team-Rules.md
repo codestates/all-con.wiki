@@ -59,7 +59,7 @@
     `Feat: Add get data api function !BREAKING CHANGE: change API arguments`
     
 
->**코드 작성 주요 규칙**
+### ⌨ **코드 작성 주요 규칙**
 
 - 변수·함수명 표기법은 카멜 표기법(camel case)를 따릅니다. (ex. 변수: `userInfo`, 함수: `handleDeleteButton`)
 - 코드 기술 우선순위는 다음을 따릅니다:
@@ -71,11 +71,13 @@
   - 지역 상태(state) (`useState`)
   - useEffect
   - handler 함수 (기능별로 정렬합니다)
+
 - useSelector로 전역상태를 가져올 때, 구조분해 할당을 사용합니다. (ex. `const { isLogin } = useSelector(state => state.auth);`)
 - 구조분해 할당을 사용할 때, 다음 코드 작성법을 따릅니다: (ex. `const { isLogin } ...` (O) / `const {isLogin} ...` (X))
 - if문 소괄호() 작성할 때, 다음 코드 작성법을 따릅니다: (ex. `if(!abc || !def) ...` (O) / `if( !abc || !def ) ...` (X))
 - if문 작성시 실행문(statement)이 한 줄일 경우, 중괄호를 사용하지 않고 한 줄로 코드를 작성합니다. (ex. `if(abc) return abc`)
 - store 작성시 종류별, 기능별 등을 고려해서 간결하게 코드를 작성합니다. 
+
 - css 기술 우선순위는 다음을 따릅니다:
   - z-index  
   - position (ex. absolute, relative)
@@ -90,13 +92,14 @@
 - 코드가 끝난 마지막에 `;` 사용
 - 오직 single quote만 사용, 템플릿 리터럴은 표현식 사용할때만 사용하세요.
 - var 는 사용하지 않습니다.
+
 - 키워드 다음엔 스페이스 하나를 띄워주세요.
 - 더 많은 정보는 [https://standardjs.com/rules.html](https://standardjs.com/rules.html) 를 참고하세요.
     - 위 링크의 룰에서 오직 한 가지만 예외입니다. 세미 콜론 사용을 허용합니다.
     - 부득이한 경우 이외에는 화살표 함수를 사용합니다.
 
-> 브랜치 이름 형식
-> 
+### 🌿브랜치 이름 형식
+
 
 [https://camo.githubusercontent.com/02a88b8466556dfbe67831ae36227d562651953a41ad7f5999047f2f03446f3f/68747470733a2f2f696d616765732e76656c6f672e696f2f696d616765732f626c61636b646176696c30312f706f73742f33636565363036662d363031382d346237382d386362322d6664353436623638393463662f3131312e706e67](https://camo.githubusercontent.com/02a88b8466556dfbe67831ae36227d562651953a41ad7f5999047f2f03446f3f/68747470733a2f2f696d616765732e76656c6f672e696f2f696d616765732f626c61636b646176696c30312f706f73742f33636565363036662d363031382d346237382d386362322d6664353436623638393463662f3131312e706e67)
 
