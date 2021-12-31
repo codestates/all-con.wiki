@@ -120,8 +120,8 @@
 
 #### PR 제목 (예시참고)
 
-    `[Client] / In Progress: handleDeleteBtn / #88` <br>
-    `[Server] / Done: main page css / #88` <br>
+    [Client] / In Progress: handleDeleteBtn / #88` <br>
+    [Server] / Done: main page css / #88` <br>
     
 #### PR 본문
 
