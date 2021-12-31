@@ -59,7 +59,7 @@
     `Feat: Add get data api function !BREAKING CHANGE: change API arguments`
     
 
-### ⌨ **코드 작성 주요 규칙**
+### 💻 **코드 작성 주요 규칙**
 
 - 변수·함수명 표기법은 카멜 표기법(camel case)를 따릅니다.<br>
 (ex. 변수: `userInfo`, 함수: `handleDeleteButton`)
