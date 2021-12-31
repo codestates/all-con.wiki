@@ -111,7 +111,7 @@
 |------|---|---|
 |main|main|가장 최신의 배포된 버전|
 |dev|develop|릴리즈 계획에 따라서 Github의 기본 브랜치로 지정|
-|feature|feature/fe, feature/be|dev에 병합|
+|feature|feature/fe,<br>feature/be|dev에 병합|
 |hotfix|hotfix/이슈번호|메인에 병합|
 
 ![https://user-images.githubusercontent.com/77230980/138541549-798343be-623d-4ad2-8859-878c421fedb5.jpeg](https://user-images.githubusercontent.com/77230980/138541549-798343be-623d-4ad2-8859-878c421fedb5.jpeg)
