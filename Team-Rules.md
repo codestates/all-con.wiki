@@ -61,7 +61,8 @@
 
 ### ⌨ **코드 작성 주요 규칙**
 
-- 변수·함수명 표기법은 카멜 표기법(camel case)를 따릅니다. (ex. 변수: `userInfo`, 함수: `handleDeleteButton`)
+- 변수·함수명 표기법은 카멜 표기법(camel case)를 따릅니다.
+(ex. 변수: `userInfo`, 함수: `handleDeleteButton`)
 - 코드 기술 우선순위는 다음을 따릅니다:
   - import 기술 순서는 다음과 같고, 알파벳 순으로 정렬합니다:
     - 내부 파일 (ex. 컴포넌트 파일 / CSS 파일 / 이미지 파일 등)
@@ -72,13 +73,21 @@
   - useEffect
   - handler 함수 (기능별로 정렬합니다)
 
-- useSelector로 전역상태를 가져올 때, 구조분해 할당을 사용합니다. (ex. `const { isLogin } = useSelector(state => state.auth);`)
-- 구조분해 할당을 사용할 때, 다음 코드 작성법을 따릅니다: (ex. `const { isLogin } ...` (O) / `const {isLogin} ...` (X))
-- if문 소괄호() 작성할 때, 다음 코드 작성법을 따릅니다: (ex. `if(!abc || !def) ...` (O) / `if( !abc || !def ) ...` (X))
-- if문 작성시 실행문(statement)이 한 줄일 경우, 중괄호를 사용하지 않고 한 줄로 코드를 작성합니다. (ex. `if(abc) return abc`)
-- store 작성시 종류별, 기능별 등을 고려해서 간결하게 코드를 작성합니다. 
+- useSelector로 전역상태를 가져올 때, 구조분해 할당을 사용합니다. <br>
+(ex. `const { isLogin } = useSelector(state => state.auth);`)
 
-- css 기술 우선순위는 다음을 따릅니다:
+- 구조분해 할당을 사용할 때, 다음 코드 작성법을 따릅니다.<br>
+(ex. `const { isLogin } ...` (O) / `const {isLogin} ...` (X))
+
+- if문 소괄호() 작성할 때, 다음 코드 작성법을 따릅니다.<br>
+ (ex. `if(!abc || !def) ...` (O) / `if( !abc || !def ) ...` (X))
+
+- if문 작성시 실행문(statement)이 한 줄일 경우, 중괄호를 사용하지 않고 한 줄로 코드를 작성합니다.<br>
+ (ex. `if(abc) return abc`)
+
+- store 작성시 종류별, 기능별 등을 고려해서 간결하게 코드를 작성합니다. <br>
+
+- css 기술 우선순위는 다음을 따릅니다.
   - z-index  
   - position (ex. absolute, relative)
   - display (ex. flex 옵션 등)
