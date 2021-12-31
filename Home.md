@@ -5,7 +5,7 @@
 가고 싶은 콘서트가 있으신가요?<br>
 **ALL-CON**에서 예매🎟부터 동료찾기🤼‍♀️까지 한번에 해결해요!
 
-![로고](https://user-images.githubusercontent.com/85756211/147750159-90b22ea9-1ce9-44f3-bc98-b93db874676f.png)
+![로고 (1)](https://user-images.githubusercontent.com/85756211/147806670-c8345421-2185-45ae-815c-4f1d216adfcf.png)
 
 ALL-CON은 각 사이트들의 **콘서트 정보를 한 눈에** 볼 수 있는 **콘서트 종합 정보 플랫폼**이에요.<br>
 각 사이트들의 단독 판매 콘서트까지 한눈에 보고 비교해보세요!🤩<br>
