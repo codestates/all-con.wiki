@@ -1,9 +1,1 @@
-![allcon-1](https://user-images.githubusercontent.com/87594392/147765190-16092bb6-cc9c-408b-b453-594f34eac46c.png)
-<br>
-![allcon-2](https://user-images.githubusercontent.com/87594392/147765267-0b71c70e-f29d-4716-8589-6e9931c546ef.png)
-<br>
-![allcon-3](https://user-images.githubusercontent.com/87594392/147765290-0632ea06-1ba6-4d4f-9b30-aacecc5ef116.png)
-<br>
-![allcon-4](https://user-images.githubusercontent.com/87594392/147765372-bb8d2404-1a1a-463b-9bba-7c812d1cf50f.png)
-<br>
-![allcon-5](https://user-images.githubusercontent.com/87594392/147765380-d79fcebc-f7e0-45b0-ab5b-878052665900.png)
+# 📃 <a href="https://gi-ppeum-kim.gitbook.io/untitled/" target="_blank">API Document</a> 바로가기
