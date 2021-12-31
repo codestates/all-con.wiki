@@ -88,10 +88,13 @@
 - store 작성시 종류별, 기능별 등을 고려해서 간결하게 코드를 작성합니다. <br>
 
 - css 기술 우선순위는 다음을 따릅니다.
+```
   - z-index  
   - position (ex. absolute, relative)
   - display (ex. flex 옵션 등)
   - width / height / top / left 등 크기 및 위치에 관련된 옵션들
+```
+
 - css 기술시, `%` 우선해서 기술합니다.
 - css 기술시, 단독 요소인 경우는 `id`를 사용하고 여러 요소에 적용하는 경우는 `className`을 사용한다.
 - css 기술시, `<div>` 남용하지 않는다. 
