@@ -110,6 +110,16 @@
 </details>
 
 <details>
+<summary>마이 페이지(OAuth 가입)</summary>
+<div markdown="1">
+       
+![마이 페이지 (OAuth 가입)](https://user-images.githubusercontent.com/85841690/147805563-78d6e085-e6bc-4e41-a04a-a877684816e9.png)
+
+</div>
+</details>
+
+
+<details>
 <summary>마이 페이지(프로필 수정)</summary>
 <div markdown="1">
        
