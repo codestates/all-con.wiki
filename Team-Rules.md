@@ -77,10 +77,10 @@
 (ex. `const { isLogin } = useSelector(state => state.auth);`)
 
 - 구조분해 할당을 사용할 때, 다음 코드 작성법을 따릅니다.<br>
-(ex. `const { isLogin } ...` (O) / `const {isLogin} ...` (X))
+(ex. `const { isLogin } ...` (⭕) / `const {isLogin} ...` (❌))
 
 - if문 소괄호() 작성할 때, 다음 코드 작성법을 따릅니다.<br>
- (ex. `if(!abc || !def) ...` (O) / `if( !abc || !def ) ...` (X))
+ (ex. `if(!abc || !def) ...` (⭕) / `if( !abc || !def ) ...` (❌))
 
 - if문 작성시 실행문(statement)이 한 줄일 경우, 중괄호를 사용하지 않고 한 줄로 코드를 작성합니다.<br>
  (ex. `if(abc) return abc`)
