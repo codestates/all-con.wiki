@@ -151,6 +151,7 @@ ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 
 - NPM v8.3.0
 
 ### 📐 Prettier 옵션 통일
+```
 {
   "tabWidth": 2,
   "endOfLine": "lf",
@@ -160,3 +161,4 @@ ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 
   "trailingComma": "all",
   "printWidth": 80
 }
+```
