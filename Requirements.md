@@ -29,17 +29,16 @@
 
 ### 🤖 백엔드
 
-- S3로 파일 및 이미지 파일 업로드
-- 회원 가입시 인증 메일 발송
-- 비밀번호 찾기시 인증 메일 발송
-- Twillio를 이용히 핸드폰으로 인증번호 발송
-- nodeMailer를 이용해 이메일로 인증번호 발송
-- nodeMailer, 카카오톡 비즈 api를 이용한 알람 기능
-- 스케줄러(node schedule)에 의한 웹 크롤링 자동화
+- 비밀번호 찾기시 nodeMailer를 이용한 인증 메일 발송
+- Multer를 이용해 S3 Bucket 파일 및 이미지 파일 업로드 
+- 콘친페이지 사용 위한 계정 인증시 Twillio를 이용한 휴대폰 인증
+- 티켓오픈 시간 nodeMailer를 이용한 알람 기능
+- Cheerio, selenium을 이용한 웹크롤링
+- 스케줄러(node schedule)에 의한 웹 크롤링, 알람 자동화
 - N:M 관계 설정
 - ERD (DB Diagram) 작성
 - API 작성 툴을 사용하여 요청/응답 및 JSON 키/값 형식 기술
-- ORM 사용 (typeorm)
+- ORM 사용 (Sequelize)
 - [배포] 배포 자동화 설정
 - [배포] 도메인 구매 및 HTTPS 배포
 
@@ -61,8 +60,8 @@
 
 ### 🤖 백엔드
 
-- redis를 이용한 캐싱
-- 내 위치를 기반한 콘서트 장소 지도 맵핑 (위치 기반 기능)
+- 웹 크롤링 DB redis를 이용한 캐싱
+- nodeMailer만 이용하는 알람 기능 외에 카카오톡 비즈, Twillio를 이용한 핸드폰 알람 구현 추가 구현
 - 대댓글 구현을 위한 스키마 수정
 
 # 🎃Nightmare
