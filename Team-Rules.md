@@ -98,8 +98,8 @@
 
 - css 기술시, `%` 우선해서 기술합니다.
 - css 기술시, 단독 요소인 경우는 `id`를 사용하고 여러 요소에 적용하는 경우는 `className`을 사용한다.
-- id와 className 작성시 underbar를 사용합니다. 
-```(ex. <h1 id='concert_page'></h1>)```
+- id와 className 작성시 camel case를 사용합니다. 
+```(ex. <h1 id='concertPage'></h1>)```
 - css 기술시, `<div>` 남용하지 않는다. 
 - css 기술시, Hex 코드를 우선해서 사용합니다. (ex. #C4C4C4) 
 - 주석: 개인이 판단했을 때 설명이 필요한 부분에 작성해주세요.
