@@ -2,4 +2,4 @@
 <br>
 <br>
 
-![스크린샷, 2022-01-06 16-19-17](https://user-images.githubusercontent.com/83164003/148344328-3773900e-b1b7-4806-a9bd-5058f02a50b9.png)
+![스크린샷, 2022-01-07 14-06-25](https://user-images.githubusercontent.com/83164003/148494986-13f41dcb-bfd4-4409-b03d-2ebae0dddedb.png)
