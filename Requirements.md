@@ -32,6 +32,7 @@
 - Multer를 이용해 S3 Bucket 파일 및 이미지 파일 업로드 
 - 콘친페이지 사용 위한 계정 인증시 Twillio를 이용한 휴대폰 인증
 - 티켓오픈 시간 nodeMailer를 이용한 알람 기능
+- 티켓오픈 시간 Twillio를 이용한 문자메시지 알람 기능
 - Cheerio, selenium을 이용한 웹크롤링
 - 스케줄러(node schedule)에 의한 웹 크롤링, 알람 자동화
 - N:M 관계 설정
