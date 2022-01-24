@@ -1,1 +1,1 @@
-![Web App Reference Architecture (3)](https://user-images.githubusercontent.com/87594392/148315975-5dcfe219-77ba-42e3-81d6-89c78e8a9c37.png)
+![Web App Reference Architecture (4)](https://user-images.githubusercontent.com/87594392/150776342-5d310fcf-8abb-4b42-b53e-db824b51fbbe.png)
